@@ -29,4 +29,5 @@ API Spring Boot com MySQL, WireMock, Swagger e arquitetura em camadas.
 ## Contato
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tjdiegoss)
-[![E-mail](https://img.shields.io/badge/-E--mail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diegle@live.com)
+[![WhatsApp](https://img.shields.io/badge/-WhatsApp-%2325D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511989046759?text=Ol%C3%A1%2C%20Diego!%20Vi%20seu%20perfil%20no%20GitHub%20e%20quero%20conversar.)
+[![E-mail](https://img.shields.io/badge/-E--mail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zediegot@gmail.com)
