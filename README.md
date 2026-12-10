@@ -10,11 +10,8 @@ Serviço de autenticação e autorização com Java 21, Spring Boot, Spring Secu
 ### [TrackFlow Order Service](https://github.com/tenoriodiego/trackflow-order-service)
 Serviço de pedidos com clientes, endereços, histórico de status, código de rastreamento, regras de transição, paginação, Flyway e testes automatizados.
 
-### [Desafio Preço Justo](https://github.com/tenoriodiego/desafio-preco-justo)
-API de domínio com controllers, services, DTOs, entidades, relatórios em Excel, Flyway, Docker Compose e testes automatizados.
-
-### [CEP Consumer API](https://github.com/tenoriodiego/cep-consumer-api)
-API Spring Boot com MySQL, WireMock, Swagger e arquitetura em camadas.
+### [TrackFlow Frontend](https://github.com/tenoriodiego/trackflow-frontend)
+Interface web da plataforma TrackFlow com React, TypeScript e Tailwind CSS, com dashboard de pedidos, entregas, rastreamento e entregadores. [Ver demonstração](https://tenoriodiego.github.io/trackflow-frontend/)
 
 ## Stack
 
