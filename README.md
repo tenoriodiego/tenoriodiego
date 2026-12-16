@@ -5,10 +5,13 @@ Desenvolvedor backend focado em **Java e Spring Boot**, com projetos práticos d
 ## Projetos em destaque
 
 ### [TrackFlow Auth Service](https://github.com/tenoriodiego/trackflow-auth-service)
-Serviço de autenticação e autorização com Java 21, Spring Boot, Spring Security, JWT com refresh token, PostgreSQL, Flyway, OpenAPI, Testcontainers e Docker.
+**Concluído e publicado em produção** (Render + Neon). Autenticação e gerenciamento de usuários com Java 21, Spring Boot, Spring Security e JWT com claim `userId`, PostgreSQL, Flyway, OpenAPI, Actuator, testes automatizados e Docker.
 
 ### [TrackFlow Order Service](https://github.com/tenoriodiego/trackflow-order-service)
-Serviço de pedidos com clientes, endereços, histórico de status, código de rastreamento, regras de transição, paginação, Flyway e testes automatizados.
+**Concluído nesta etapa e publicado em produção** (Render + Neon). CRUD de clientes, endereços e pedidos, JWT validado, isolamento de dados por usuário (`createdBy`), consulta por ID e código de rastreamento, atualização de status com histórico, Flyway, Docker e testes unitários, de persistência e de integração.
+
+### [TrackFlow Delivery Service](https://github.com/tenoriodiego/trackflow-delivery-service)
+**Em desenvolvimento.** Microsserviço de entregas seguindo a referência arquitetural do Order Service: Java 21, Spring Boot, JWT, isolamento por `createdBy`, PostgreSQL próprio e Flyway. Etapa 1 (estrutura e configuração) concluída e publicada; modelagem e persistência em andamento.
 
 ### [TrackFlow Frontend](https://github.com/tenoriodiego/trackflow-frontend)
 Interface web da plataforma TrackFlow com React, TypeScript e Tailwind CSS, com dashboard de pedidos, entregas, rastreamento e entregadores. [Ver demonstração](https://tenoriodiego.github.io/trackflow-frontend/)
