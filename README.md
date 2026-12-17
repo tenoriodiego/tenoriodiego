@@ -11,7 +11,7 @@ Desenvolvedor backend focado em **Java e Spring Boot**, com projetos práticos d
 **Concluído nesta etapa e publicado em produção** (Render + Neon). CRUD de clientes, endereços e pedidos, JWT validado, isolamento de dados por usuário (`createdBy`), consulta por ID e código de rastreamento, atualização de status com histórico, Flyway, Docker e testes unitários, de persistência e de integração.
 
 ### [TrackFlow Delivery Service](https://github.com/tenoriodiego/trackflow-delivery-service)
-**Em desenvolvimento.** Microsserviço de entregas seguindo a referência arquitetural do Order Service: Java 21, Spring Boot, JWT, isolamento por `createdBy`, PostgreSQL próprio e Flyway. Etapa 1 (estrutura e configuração) concluída e publicada; modelagem e persistência em andamento.
+**Concluído e publicado em produção** (Render + Neon). Gerenciamento de entregadores e entregas, controle de status e histórico de eventos, Java 21, Spring Boot, JWT, isolamento por `createdBy`, PostgreSQL independente, Flyway, Swagger/OpenAPI e Actuator.
 
 ### [TrackFlow Frontend](https://github.com/tenoriodiego/trackflow-frontend)
 Interface web da plataforma TrackFlow com React, TypeScript e Tailwind CSS, com dashboard de pedidos, entregas, rastreamento e entregadores. [Ver demonstração](https://tenoriodiego.github.io/trackflow-frontend/)
