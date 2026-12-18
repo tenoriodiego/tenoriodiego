@@ -31,3 +31,7 @@ Interface web da plataforma TrackFlow com React, TypeScript e Tailwind CSS, com 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tjdiegoss)
 [![WhatsApp](https://img.shields.io/badge/-WhatsApp-%2325D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511989046759?text=Ol%C3%A1%2C%20Diego!%20Vi%20seu%20perfil%20no%20GitHub%20e%20quero%20conversar.)
 [![E-mail](https://img.shields.io/badge/-E--mail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zediegot@gmail.com)
+### TrackFlow API Gateway
+
+**Concluído e publicado em produção** (Render). Porta única de entrada da plataforma com Spring Cloud Gateway: roteamento para Auth, Order e Delivery, validação de JWT HS256 na borda, CORS e Actuator.
+
