@@ -13,6 +13,9 @@ Desenvolvedor backend focado em **Java e Spring Boot**, com projetos práticos d
 ### [TrackFlow Delivery Service](https://github.com/tenoriodiego/trackflow-delivery-service)
 **Concluído e publicado em produção** (Render + Neon). Gerenciamento de entregadores e entregas, controle de status e histórico de eventos, Java 21, Spring Boot, JWT, isolamento por `createdBy`, PostgreSQL independente, Flyway, Swagger/OpenAPI e Actuator.
 
+### [TrackFlow API Gateway](https://github.com/tenoriodiego/trackflow-api-gateway)
+**Concluído e publicado em produção** (Render). Porta única de entrada da plataforma com Spring Cloud Gateway: roteamento para Auth, Order e Delivery, validação de JWT HS256 na borda, CORS e Actuator.
+
 ### [TrackFlow Frontend](https://github.com/tenoriodiego/trackflow-frontend)
 Interface web da plataforma TrackFlow com React, TypeScript e Tailwind CSS, com dashboard de pedidos, entregas, rastreamento e entregadores. [Ver demonstração](https://tenoriodiego.github.io/trackflow-frontend/)
 
@@ -31,7 +34,3 @@ Interface web da plataforma TrackFlow com React, TypeScript e Tailwind CSS, com 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tjdiegoss)
 [![WhatsApp](https://img.shields.io/badge/-WhatsApp-%2325D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511989046759?text=Ol%C3%A1%2C%20Diego!%20Vi%20seu%20perfil%20no%20GitHub%20e%20quero%20conversar.)
 [![E-mail](https://img.shields.io/badge/-E--mail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zediegot@gmail.com)
-### TrackFlow API Gateway
-
-**Concluído e publicado em produção** (Render). Porta única de entrada da plataforma com Spring Cloud Gateway: roteamento para Auth, Order e Delivery, validação de JWT HS256 na borda, CORS e Actuator.
-
