@@ -1,6 +1,8 @@
 # Olá, eu sou o Diego Tenório 👋
 
-Desenvolvedor backend focado em **Java e Spring Boot**, com projetos práticos de APIs REST, autenticação, bancos relacionais e testes automatizados.
+Desenvolvedor backend **Java e Spring Boot** com mais de 3 anos de experiência em sistemas corporativos: ecossistema de emissão fiscal eletrônica (CT-e, NF-e, MDF-e e NFS-e) com integrações SEFAZ e mensageria RabbitMQ, sustentação do sistema jurídico PJe, legado de relatórios em alto volume e microsserviços de autenticação e gestão com JWT.
+
+Gosto de regras de negócio bem modeladas, testes que dão confiança para mudar o código e APIs claras de consumir. Formado em Licenciatura em Computação pela UPE e técnico em Informática pelo IFPE.
 
 ## Projetos em destaque
 
